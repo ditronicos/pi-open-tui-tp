@@ -1,0 +1,37 @@
+{
+  "name": "pi-open-tui-tp",
+  "version": "0.1.2",
+  "description": "Trust plane for the pi coding agent: name every remote-permission principal installed on this machine — SSH keys, agent keys, API tokens, cloud signing keys, OAuth logins, MCP credentials, browser sessions — and show the blast radius in one footer line.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "secrets",
+    "credentials",
+    "ssh",
+    "trust-plane",
+    "security"
+  ],
+  "license": "MIT",
+  "author": "ditronicos",
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./pi-open-tui-tp.ts"
+    ]
+  },
+  "scripts": {
+    "selftest": "node --experimental-strip-types test/selftest.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.8.0",
+    "@earendil-works/pi-coding-agent": "1.8.0",
+    "@types/node": "22.10.2",
+    "typebox": "1.0.0",
+    "typescript": "5.7.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
